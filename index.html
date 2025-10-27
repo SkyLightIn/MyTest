@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 旭瑞达 - 专业喷涂生产线解决方案提供商</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="i18n.js"></script>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> 400-XXX-XXXX</span>
+                    <span><i class="fas fa-envelope"></i> info@company.com</span>
+                </div>
+                <div class="language-selector">
+                    <a href="#" class="lang-btn active" data-lang="zh-CN">中文</a>
+                    <a href="#" class="lang-btn" data-lang="en-US">EN</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='40'%3E%3Ctext x='0' y='30' font-size='28' font-weight='bold' fill='%230066CC'%3E 旭瑞达 %3C/text%3E%3C/svg%3E" alt="Company Logo">
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav.home">首页</a></li>
+                    <li class="dropdown">
+                        <a href="#products" class="nav-link" data-i18n="nav.products">产品中心 <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#product1" data-i18n="products.product1">自动化喷涂生产线</a></li>
+                            <li><a href="#product2" data-i18n="products.product2">环保型喷涂设备</a></li>
+                            <li><a href="#product3" data-i18n="products.product3">智能化控制系统</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#solutions" class="nav-link" data-i18n="nav.solutions">解决方案</a></li>
+                    <li><a href="#cases" class="nav-link" data-i18n="nav.cases">应用案例</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">关于我们</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">联系我们</a></li>
+                </ul>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="hero-background industrial-bg-1"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="hero-title" data-i18n="hero.title">专业喷涂生产线解决方案</h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">智能化制造 · 自动化生产 · 卓越品质</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary" data-i18n="hero.btn1">立即咨询</a>
+                        <a href="#cases" class="btn btn-secondary" data-i18n="hero.btn2">查看案例</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 data-i18n="features.tech.title">技术领先</h3>
+                    <p data-i18n="features.tech.desc">采用国际先进技术，持续研发创新</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-i18n="features.quality.title">质量保证</h3>
+                    <p data-i18n="features.quality.desc">ISO认证体系，严格质量控制流程</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 data-i18n="features.eco.title">环保节能</h3>
+                    <p data-i18n="features.eco.desc">低排放低能耗，绿色制造理念</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 data-i18n="features.service.title">专业服务</h3>
+                    <p data-i18n="features.service.desc">7×24小时技术支持，快速响应</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="products.title">核心产品</h2>
+                <p class="section-subtitle" data-i18n="products.subtitle">为工业制造提供全方位喷涂解决方案</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-bg industrial-1"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 data-i18n="products.item1.name">自动化喷涂生产线</h3>
+                        <p data-i18n="products.item1.desc">全自动智能控制系统，高效生产，稳定可靠</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item1.feature1">智能编程系统</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item1.feature2">多工位集成</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item1.feature3">精准喷涂控制</span></li>
+                        </ul>
+                        <a href="#" class="product-link" data-i18n="products.learnMore">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-bg industrial-2"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 data-i18n="products.item2.name">环保型喷涂设备</h3>
+                        <p data-i18n="products.item2.desc">低VOC排放，符合环保标准，清洁生产</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item2.feature1">废气净化系统</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item2.feature2">节能型设计</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item2.feature3">智能回收</span></li>
+                        </ul>
+                        <a href="#" class="product-link" data-i18n="products.learnMore">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-bg industrial-3"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 data-i18n="products.item3.name">智能化控制系统</h3>
+                        <p data-i18n="products.item3.desc">工业4.0智能管理平台，实时监控数据分析</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item3.feature1">云端数据管理</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item3.feature2">预测性维护</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="products.item3.feature3">远程控制</span></li>
+                        </ul>
+                        <a href="#" class="product-link" data-i18n="products.learnMore">了解更多 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="solutions.title">行业解决方案</h2>
+                <p class="section-subtitle" data-i18n="solutions.subtitle">为各行业提供定制化专业解决方案</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 data-i18n="solutions.auto.title">汽车制造</h3>
+                    <p data-i18n="solutions.auto.desc">汽车零部件及整车喷涂解决方案</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-i18n="solutions.home.title">家居建材</h3>
+                    <p data-i18n="solutions.home.desc">家具、门窗、装饰材料专用生产线</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 data-i18n="solutions.machinery.title">机械装备</h3>
+                    <p data-i18n="solutions.machinery.desc">大型机械设备表面处理解决方案</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 data-i18n="solutions.elec.title">电子产品</h3>
+                    <p data-i18n="solutions.elec.desc">精密电子组件涂装保护方案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section section-padding bg-dark">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <p data-i18n="stats.customers">客户案例</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <p data-i18n="stats.projects">生产线交付</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <p data-i18n="stats.satisfaction">客户满意度 (%)</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <p data-i18n="stats.engineers">专业工程师</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="about.title">关于我们</h2>
+                <p class="section-subtitle" data-i18n="about.subtitle">专业的喷涂生产线制造商</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-i18n="about.heading">企业简介</h3>
+                    <p data-i18n="about.desc1">我们是一家专注于喷涂生产线设备研发、制造和服务的科技型企业。公司成立于1998年，经过二十多年的发展，已成为行业内知名的自动化喷涂设备供应商。</p>
+                    <p data-i18n="about.desc2">公司拥有现代化的生产基地，引进了国际先进的生产设备和技术工艺，建立了完善的质量管理体系。产品广泛应用于汽车制造、家居建材、机械装备、电子电器等多个领域。</p>
+                    <div class="about-points">
+                        <div class="point-item">
+                            <i class="fas fa-certificate"></i>
+                            <span data-i18n="about.point1">ISO 9001质量管理体系认证</span>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-award"></i>
+                            <span data-i18n="about.point2">多项国家专利技术</span>
+                        </div>
+                        <div class="point-item">
+                            <i class="fas fa-users"></i>
+                            <span data-i18n="about.point3">1000+成功案例</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-bg industrial-facility"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="cases section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="cases.title">成功案例</h2>
+                <p class="section-subtitle" data-i18n="cases.subtitle">见证卓越品质，共享成功喜悦</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-image">
+                        <div class="case-bg case-1"></div>
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag" data-i18n="cases.case1.tag">汽车制造</span>
+                        <h3 data-i18n="cases.case1.title">某知名汽车集团喷涂生产线</h3>
+                        <p data-i18n="cases.case1.desc">为国内知名汽车制造企业提供全自动喷涂生产线，提高生产效率35%，降低能耗20%。</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image">
+                        <div class="case-bg case-2"></div>
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag" data-i18n="cases.case2.tag">建材行业</span>
+                        <h3 data-i18n="cases.case2.title">高端建材表面处理项目</h3>
+                        <p data-i18n="cases.case2.desc">为建材企业打造智能化喷涂系统，实现产品质量和产量的双重提升。</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-image">
+                        <div class="case-bg case-3"></div>
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag" data-i18n="cases.case3.tag">机械设备</span>
+                        <h3 data-i18n="cases.case3.title">大型装备涂装生产线</h3>
+                        <p data-i18n="cases.case3.desc">为重型机械制造企业定制超大型喷涂设备，满足特殊规格产品需求。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="contact.title">联系我们</h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">专业团队随时为您提供咨询服务</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-i18n="contact.address">公司地址</h3>
+                            <p data-i18n="contact.address.value">中国XX省XX市XX区工业园XX路XX号</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-i18n="contact.phone">联系电话</h3>
+                            <p>400-XXX-XXXX</p>
+                            <p>+86-XXX-XXXXXXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-i18n="contact.email">电子邮箱</h3>
+                            <p>info@company.com</p>
+                            <p>sales@company.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-i18n="contact.hours">工作时间</h3>
+                            <p data-i18n="contact.hours.weekday">周一至周五：8:00 - 18:00</p>
+                            <p data-i18n="contact.hours.support">24小时技术支持热线</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="name" data-i18n="contact.form.name.placeholder" placeholder="您的姓名 *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" data-i18n="contact.form.phone.placeholder" placeholder="联系电话 *" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" data-i18n="contact.form.email.placeholder" placeholder="电子邮箱">
+                    </div>
+                    <div class="form-group">
+                        <select name="service">
+                            <option value="" data-i18n="contact.form.serviceType">请选择咨询类型</option>
+                            <option value="product" data-i18n="contact.form.serviceType.product">产品咨询</option>
+                            <option value="solution" data-i18n="contact.form.serviceType.solution">解决方案</option>
+                            <option value="service" data-i18n="contact.form.serviceType.service">技术服务</option>
+                            <option value="other" data-i18n="contact.form.serviceType.other">其他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" data-i18n="contact.form.message.placeholder" placeholder="详细需求 *" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.form.submit">提交咨询</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-about">
+                    <h3>旭瑞达</h3>
+                    <p data-i18n="footer.slogan">专业喷涂生产线解决方案提供商，致力于为客户创造更大价值。</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="微信"><i class="fab fa-weixin"></i></a>
+                        <a href="#" aria-label="新浪微博"><i class="fab fa-weibo"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.productCenter">产品中心</h4>
+                    <ul>
+                        <li><a href="#products" data-i18n="products.item1.name">自动化喷涂线</a></li>
+                        <li><a href="#products" data-i18n="products.item2.name">环保型设备</a></li>
+                        <li><a href="#products" data-i18n="products.item3.name">智能控制系统</a></li>
+                        <li><a href="#products">辅助设备</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.solutions">解决方案</h4>
+                    <ul>
+                        <li><a href="#solutions" data-i18n="solutions.auto.title">汽车制造</a></li>
+                        <li><a href="#solutions" data-i18n="solutions.home.title">家居建材</a></li>
+                        <li><a href="#solutions" data-i18n="solutions.machinery.title">机械装备</a></li>
+                        <li><a href="#solutions" data-i18n="solutions.elec.title">电子电器</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.companyInfo">企业信息</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer.about">关于我们</a></li>
+                        <li><a href="#cases" data-i18n="footer.cases">成功案例</a></li>
+                        <li><a href="#contact" data-i18n="footer.contact">联系方式</a></li>
+                        <li><a href="#" data-i18n="footer.news">新闻动态</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 旭瑞达 版权所有 | ICP备案号：XXXXX | 经营许可证：XXX</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本地测试 - 网站部署检查清单</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #0066CC;
+            margin-bottom: 20px;
+        }
+        
+        .checklist {
+            list-style: none;
+        }
+        
+        .checklist li {
+            padding: 15px;
+            margin: 10px 0;
+            background: #f9f9f9;
+            border-left: 4px solid #0066CC;
+            border-radius: 5px;
+        }
+        
+        .checklist li strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        
+        .checklist li p {
+            color: #666;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #0066CC;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #004c99;
+        }
+        
+        .alert {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .success {
+            background: #d4edda;
+            border-color: #28a745;
+            color: #155724;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 部署前检查清单</h1>
+        
+        <div class="alert success">
+            <strong>✅ 准备工作已完成！</strong><br>
+            您的网站文件已经准备就绪，请按照以下清单检查。
+        </div>
+        
+        <h2>📋 部署前必须完成</h2>
+        <ul class="checklist">
+            <li>
+                <strong>1. 更新公司名称</strong>
+                <p>在 <code>index.html</code> 中搜索"【公司名称】"，替换为你的实际公司名</p>
+            </li>
+            <li>
+                <strong>2. 更新联系方式</strong>
+                <p>修改电话号码、邮箱地址、公司地址等信息</p>
+            </li>
+            <li>
+                <strong>3. 添加Logo</strong>
+                <p>替换导航栏中的Logo图片路径</p>
+            </li>
+            <li>
+                <strong>4. 更新产品信息</strong>
+                <p>根据实际情况修改产品列表、特性等</p>
+            </li>
+            <li>
+                <strong>5. 修改统计数据</strong>
+                <p>更新客户数量、项目数量等真实数据</p>
+            </li>
+            <li>
+                <strong>6. 测试移动端显示</strong>
+                <p>用手机浏览器打开文件，检查显示是否正常</p>
+            </li>
+        </ul>
+        
+        <h2>🌐 部署选项</h2>
+        <p>选择一种方式部署你的网站：</p>
+        
+        <ul class="checklist">
+            <li>
+                <strong>选项1：GitHub Pages（推荐新手）</strong>
+                <p>免费，5分钟部署，全球可访问</p>
+            </li>
+            <li>
+                <strong>选项2：腾讯云COS（推荐国内）</strong>
+                <p>国内访问快，配置简单，费用低廉</p>
+            </li>
+            <li>
+                <strong>选项3：自建服务器</strong>
+                <p>完全控制，适合企业使用</p>
+            </li>
+        </ul>
+        
+        <h2>📖 操作步骤</h2>
+        
+        <div class="alert">
+            <strong>详细教程已准备好！</strong>
+            <p>查看以下文件获取完整部署指南：</p>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li><code>部署指南.md</code> - 完整部署方案</li>
+                <li><code>快速部署-腾讯云.md</code> - 5分钟快速上线</li>
+                <li><code>移动端说明.md</code> - 移动端特性说明</li>
+            </ul>
+        </div>
+        
+        <h2>✅ 快速测试</h2>
+        <p>在部署到服务器之前，先用浏览器测试：</p>
+        
+        <a href="index.html" class="btn">立即打开网站测试</a>
+        
+        <h2>📱 移动端测试</h2>
+        <ol style="margin-left: 20px;">
+            <li>打开手机浏览器</li>
+            <li>输入电脑的IP地址 + 文件名</li>
+            <li>或使用浏览器工具（F12）切换到移动设备模式</li>
+        </ol>
+        
+        <div class="alert success" style="margin-top: 30px;">
+            <strong>💡 提示</strong><br>
+            如果需要修改内容，直接编辑文件即可。修改后保存，刷新浏览器即可看到效果。
+        </div>
+    </div>
+</body>
+</html>
+
